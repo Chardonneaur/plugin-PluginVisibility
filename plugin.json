@@ -1,0 +1,30 @@
+{
+    "name": "PluginVisibility",
+    "description": "Hide specific plugins from non-Super User accounts. Control visibility of menus, reports, widgets and API access.",
+    "version": "1.0.0",
+    "theme": false,
+    "require": {
+        "matomo": ">=5.0.0-b1,<6.0.0-b1",
+        "php": ">=7.4.0"
+    },
+    "authors": [
+        {
+            "name": "Chardonneaur",
+            "homepage": "https://github.com/Chardonneaur"
+        }
+    ],
+    "license": "GPL-3.0+",
+    "homepage": "https://github.com/Chardonneaur/plugin-PluginVisibility",
+    "keywords": [
+        "permissions",
+        "visibility",
+        "access-control",
+        "hide-plugins",
+        "super-user"
+    ],
+    "support": {
+        "issues": "https://github.com/Chardonneaur/plugin-PluginVisibility/issues",
+        "source": "https://github.com/Chardonneaur/plugin-PluginVisibility"
+    },
+    "category": "security"
+}
